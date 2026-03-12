@@ -20,7 +20,7 @@ jobs:
 
       - name: Run container
         run: |
-          docker run -d -p 8080:5000 --name app-test escape-app
+          docker run -d -p 8080:8080 --name app-test escape-app
           sleep 5
           curl --fail http://localhost:8080 || (docker logs app-test && exit 1)
 
